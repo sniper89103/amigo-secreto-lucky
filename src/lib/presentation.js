@@ -1,0 +1,1 @@
+export const CHANNEL_NAME = 'lucky-amigo-secreto'
